@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "review": {
+      "commit": "fd85d6ad52a1e73f75a593f1fffd1d18780350e2",
+      "computedHash": "0f149fce50334f8663916fd497d1bc517f92ed5cb39c908c890feaa5ec1e9894",
+      "skillPath": "skills/review/SKILL.md",
+      "source": "jsmastery-pro/jsm-agent-skill",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
